@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Порівняння Render та Vercel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Порівняння хостинг-платформ: Render vs Vercel</h1>
+    
+    <table class="comparison-table">
+        <thead>
+            <tr>
+                <th>Характеристика</th>
+                <th class="render-col">Render</th>
+                <th class="vercel-col">Vercel</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>**Основний фокус**</td>
+                <td class="render-col">Full-Stack додатки, бекенд-сервіси, бази даних.</td>
+                <td class="vercel-col">Frontend (Next.js), статичні сайти, Serverless-функції.</td>
+            </tr>
+            <tr>
+                <td>**Архітектура**</td>
+                <td class="render-col">Serverful (довготривалі Web Services, Workers).</td>
+                <td class="vercel-col">Serverless (Edge Functions, Serverless Functions).</td>
+            </tr>
+            <tr>
+                <td>**Підтримка баз даних**</td>
+                <td class="render-col green">Вбудовані керовані бази даних (PostgreSQL, Redis).</td>
+                <td class="vercel-col red">Вимагає інтеграції зі сторонніми постачальниками.</td>
+            </tr>
+            <tr>
+                <td>**WebSockets**</td>
+                <td class="render-col green">Так, нативно підтримується.</td>
+                <td class="vercel-col red">Ні, вимагає сторонніх провайдерів.</td>
+            </tr>
+            <tr>
+                <td>**Docker**</td>
+                <td class="render-col green">Так, можна розгортати за допомогою Docker.</td>
+                <td class="vercel-col red">Ні, не підтримується.</td>
+            </tr>
+            <tr>
+                <td>**Мови та фреймворки**</td>
+                <td class="render-col">Широкий спектр.</td>
+                <td class="vercel-col">Оптимізований для Next.js, React, Vue.js.</td>
+            </tr>
+            <tr>
+                <td>**Прогнозованість ціноутворення**</td>
+                <td class="render-col green">Більш прогнозована.</td>
+                <td class="vercel-col red">Менш прогнозована (заснована на використанні).</td>
+            </tr>
+            <tr>
+                <td>**Розгортання**</td>
+                <td class="render-col">Continuous Deployment.</td>
+                <td class="vercel-col green">Instant Deployments.</td>
+            </tr>
+            <tr>
+                <td>**Складність початкового налаштування**</td>
+                <td class="render-col red">Трохи вища.</td>
+                <td class="vercel-col green">Дуже просте, "Zero Configuration".</td>
+            </tr>
+            <tr>
+                <td>**Free Tier**</td>
+                <td class="render-col green">Так, є щедрий Free Tier.</td>
+                <td class="vercel-col green">Так, є дуже щедрий Free Tier.</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
