@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.comparison-table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.comparison-table th, .comparison-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.render-col {
+    background-color: #ecf0f1; 
+}
+
+.vercel-col {
+    background-color: #f7f9f9;
+}
+
+.green {
+    background-color: #e6ffe6;
+    border-left: 3px solid #2ecc71;
+}
+
+.red {
+    background-color: #ffe6e6;
+    border-left: 3px solid #e74c3c;
+}
+/
+.comparison-table tbody tr td:first-child {
+    font-weight: bold;
+    background-color: #dce1e5;
+}
